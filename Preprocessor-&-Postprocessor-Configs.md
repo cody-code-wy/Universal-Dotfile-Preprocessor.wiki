@@ -16,16 +16,6 @@ Default is `1`
 #@scripts-enabled=1
 ```
 
-## required-commands
-
-This will check the your $PATH for the semicolon seperated list of commands. If any command cannot be found in your $PATH then scripts-enabled will be set to 0, and the user will be notifed which commands are missing, and be asked if they would like to continue or abort.
-
-This has no defaults as it acts as a directive.
-
-```
-#@required-commands=git;which;curl
-```
-
 ## output-comments
 
 #### Options
