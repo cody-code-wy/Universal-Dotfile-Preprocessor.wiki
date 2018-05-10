@@ -25,3 +25,31 @@ Toggelable lines are used when using the UDP output type. These lines are meant 
 ```
 # some disabled line that will be enabled X#
 ```
+
+## Debug Line
+
+Debug Line directives allow you to see how the preprocessor is interperiting the file by dumiping states, or dropping into a repl.
+
+Debug State
+
+```
+#?DS?#
+```
+
+Dump Globals
+
+```
+#?DG?#
+```
+
+Dump Processor State
+
+```
+#?DP?#
+```
+
+Interactive debugging REPL
+
+```
+#?DI?#
+```
