@@ -63,3 +63,16 @@ Interactive debugging REPL
 ```
 #?DI?#
 ```
+
+Dump Engine State
+
+```
+#?DE?#
+```
+
+Debugging Mark
+
+```
+#?DM?# mark name will be printed
+#?DM?#the space in not needed
+```
