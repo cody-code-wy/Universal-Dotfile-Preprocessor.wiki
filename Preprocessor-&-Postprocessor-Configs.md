@@ -22,7 +22,7 @@ Default is `1`
 
 - None - comments will be output with just the comment-character prepended
 - Spaced - comments will be output with the comment-character and a space prepended
-- Chars - comments will be output with the the second argument prepended. This will not prepend the comment-charater so you should include it
+- Chars - comments will be output with the comment-character and the second argument prepended.
 
 Default is `None`
 
