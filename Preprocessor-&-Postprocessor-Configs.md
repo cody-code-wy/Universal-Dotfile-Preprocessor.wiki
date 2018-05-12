@@ -105,19 +105,3 @@ Default is `0`
 ```
 #@output-rotation=2
 ```
-
-## output-type
-
-#### Options
-- UDP - Output disabled lines in comments, and leave all UDP commands in place, recommended that the UDP commands are commented in the source file.
-- Comment - Output disabled lines in comments, and remove all UDP commands completely
-- Mini - Do not output disabled lines or UDP commands at all
-- Pico - Do not output disabled lines or UDP commands at all, and strip all baked in comments leaving only non-commented lines in the file
-
-Default is `Mini`
-
-```
-#@output-type=Pico
-```
-
-## 
