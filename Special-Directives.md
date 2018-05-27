@@ -36,7 +36,7 @@ This has no defaults as it acts as a directive.
 #Required-commands git;which;curl
 ```
 
-## Scripts
+## Script Insertions
 
 Executs the script between `<#` and `#>` with bash and puts the output into the file in place of the script tag
 
