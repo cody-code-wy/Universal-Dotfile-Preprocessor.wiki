@@ -20,6 +20,8 @@ See the Preprocessor Config `section-style' for style options.
 
 ## Toggelable Lines
 
+_Currently Not Implemented_
+
 Toggelable lines are used when using the UDP output type. These lines are meant to be uncommented if the conditional they are in is enabled. The lines must end with the characters `X#` as the last 2 characters on the line. This is meant to be used for configs that are compiled in place.
 
 ```
