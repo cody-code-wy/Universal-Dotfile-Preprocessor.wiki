@@ -38,7 +38,7 @@ This has no defaults as it acts as a directive.
 
 ## Scripts
 
-Executs the script between '<#' and '#>' with bash and puts the output into the file in place of the script tag
+Executs the script between `<#` and `#>` with bash and puts the output into the file in place of the script tag
 
 ```
 <# echo $USER #>
