@@ -36,6 +36,14 @@ This has no defaults as it acts as a directive.
 #Required-commands git;which;curl
 ```
 
+## Scripts
+
+Executs the script between '<#' and '#>' with bash and puts the output into the file in place of the script tag
+
+```
+<# echo $USER #>
+```
+
 ## Debug Line
 
 Debug Line directives allow you to see how the preprocessor is interperiting the file by dumiping states, or dropping into a repl.
